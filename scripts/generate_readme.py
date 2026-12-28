@@ -190,7 +190,7 @@ def build_contributions_section(repos, custom):
         if readme_url:
             title += f" · [📖 README]({readme_url})"
 
-        lines.append(f"**{title}** - my last contribution: {date}\n  {desc}")
+        lines.append(f"**{title}** - my last contribution: {date} \n  {desc}")
 
     return "\n".join(lines)
 
