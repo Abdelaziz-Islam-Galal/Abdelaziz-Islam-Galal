@@ -28,7 +28,9 @@
 
 ---
 
-## Pull Requests
+## Pull Requests to Other Projects
+
+_PRs to repos I have no formal affiliation with_
 
 <!-- PRS_START -->
 _Loading…_

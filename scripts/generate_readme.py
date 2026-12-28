@@ -31,8 +31,12 @@ def replace_block(text, start_marker, end_marker, content):
     _, _, after = rest.partition(end_marker)
     return f"{before}{start_marker}\n\n{content}\n\n{end_marker}{after}"
 
-def get_pull_requests():
-    """Fetch PRs authored by USERNAME across all public repos."""
+def repo_owner_from_url(repo_api_url):
+    # https://api.github.com/repos/owner/name -> "owner"
+    parts = repo_api_url.rstrip("/").split("/")
+    return parts[-2]
+
+def get_pull_requests(exclude_owned_and_collab=True):
     prs = []
     page = 1
     while True:
@@ -47,6 +51,21 @@ def get_pull_requests():
         if len(items) < 100:
             break
         page += 1
+
+    if exclude_owned_and_collab:
+        my_repos = {
+            r["full_name"].lower()
+            for r in get_repos()
+        }
+        prs = [
+            p for p in prs
+            if repo_name_from_url(p["repository_url"]).lower() not in my_repos
+        ]
+    else:
+        prs = [
+            p for p in prs
+            if repo_owner_from_url(p["repository_url"]).lower() != USERNAME.lower()
+        ]
     return prs
 
 def repo_name_from_url(repo_api_url):
