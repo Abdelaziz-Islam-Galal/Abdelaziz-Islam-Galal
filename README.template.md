@@ -28,9 +28,9 @@
 
 ---
 
-## Pull Requests to Other Projects
+## Open Source Contributions
 
-_PRs to repos I have no formal affiliation with_
+_Pull requests to external projects I don't own or maintain._
 
 <!-- PRS_START -->
 _Loading…_

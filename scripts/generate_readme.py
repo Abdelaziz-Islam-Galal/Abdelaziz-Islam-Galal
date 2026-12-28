@@ -36,7 +36,24 @@ def repo_owner_from_url(repo_api_url):
     parts = repo_api_url.rstrip("/").split("/")
     return parts[-2]
 
-def get_pull_requests(exclude_owned_and_collab=True):
+def get_affiliated_repos():
+    """Repos where you are owner, collaborator, or org member."""
+    repos = []
+    page = 1
+    while True:
+        batch = api_get(
+            f"/user/repos?per_page=100&page={page}"
+            "&affiliation=owner,collaborator,organization_member"
+            "&sort=pushed&direction=desc"
+        )
+        if not batch:
+            break
+        repos.extend(batch)
+        page += 1
+    return repos
+
+def get_pull_requests():
+    """PRs authored by USERNAME, excluding any repo you're affiliated with."""
     prs = []
     page = 1
     while True:
@@ -52,20 +69,15 @@ def get_pull_requests(exclude_owned_and_collab=True):
             break
         page += 1
 
-    if exclude_owned_and_collab:
-        my_repos = {
-            r["full_name"].lower()
-            for r in get_repos()
-        }
-        prs = [
-            p for p in prs
-            if repo_name_from_url(p["repository_url"]).lower() not in my_repos
-        ]
-    else:
-        prs = [
-            p for p in prs
-            if repo_owner_from_url(p["repository_url"]).lower() != USERNAME.lower()
-        ]
+    affiliated = {
+        r["full_name"].lower()
+        for r in get_affiliated_repos()
+    }
+
+    prs = [
+        p for p in prs
+        if repo_name_from_url(p["repository_url"]).lower() not in affiliated
+    ]
     return prs
 
 def repo_name_from_url(repo_api_url):
@@ -168,7 +180,6 @@ def load_custom_descriptions():
 
 def build_contributions_section(repos, custom):
     lines = []
-    # Sort latest -> oldest by pushed_at
     repos.sort(key=get_last_contribution_date, reverse=True)
 
     for repo in repos:
@@ -176,21 +187,20 @@ def build_contributions_section(repos, custom):
         full = repo["full_name"]
         desc = repo.get("description") or ""
 
-        # Merge GitHub description + your custom addition (never overwritten)
         extra = custom.get(name, "").strip()
         if extra:
             desc = f"{desc} {extra}".strip() if desc else extra
         if not desc:
             desc = "_No description provided._"
 
-        date = get_last_contribution_date(repo)[:10]  # YYYY-MM-DD
+        date = get_last_contribution_date(repo)[:10]
         readme_url = has_readme(full)
 
         title = f"[{name}]({repo['html_url']})"
         if readme_url:
             title += f" · [📖 README]({readme_url})"
 
-        lines.append(f"**{title}** - my last contribution: {date} \n  {desc}")
+        lines.append(f"- **{title}** - my last contribution: {date}  \n{desc}")
 
     return "\n".join(lines)
 
