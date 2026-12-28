@@ -47,88 +47,88 @@ _No public pull requests yet._
 
 <!-- CONTRIBUTIONS_START -->
 
-**[Order-Processing-System](https://github.com/Ziad-Gebril/Order-Processing-System) · [📖 README](https://github.com/Ziad-Gebril/Order-Processing-System/blob/main/README.md)** - my last contribution: 2026-12-26
+**[Order-Processing-System](https://github.com/Ziad-Gebril/Order-Processing-System) · [📖 README](https://github.com/Ziad-Gebril/Order-Processing-System/blob/main/README.md)** - my last contribution: 2026-12-26 
   _No description provided._
-**[scripts](https://github.com/Abdelaziz-Islam-Galal/scripts) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/scripts/blob/main/README.md)** - my last contribution: 2026-12-15
+**[scripts](https://github.com/Abdelaziz-Islam-Galal/scripts) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/scripts/blob/main/README.md)** - my last contribution: 2026-12-15 
   bash scripts that makes my laptop feel more "homey"
-**[os-lab6_cpu-scheduling-algorithms](https://github.com/Abdelaziz-Islam-Galal/os-lab6_cpu-scheduling-algorithms) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab6_cpu-scheduling-algorithms/blob/main/README.md)** - my last contribution: 2026-12-15
+**[os-lab6_cpu-scheduling-algorithms](https://github.com/Abdelaziz-Islam-Galal/os-lab6_cpu-scheduling-algorithms) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab6_cpu-scheduling-algorithms/blob/main/README.md)** - my last contribution: 2026-12-15 
   _No description provided._
-**[DataBase-Labs](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs/blob/main/README.md)** - my last contribution: 2026-12-12
+**[DataBase-Labs](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs/blob/main/README.md)** - my last contribution: 2026-12-12 
   _No description provided._
-**[os-lab5-docker-intro](https://github.com/Abdelaziz-Islam-Galal/os-lab5-docker-intro)** - my last contribution: 2026-12-05
+**[os-lab5-docker-intro](https://github.com/Abdelaziz-Islam-Galal/os-lab5-docker-intro)** - my last contribution: 2026-12-05 
   _No description provided._
-**[os-lab4_producer-consumer-problem](https://github.com/Abdelaziz-Islam-Galal/os-lab4_producer-consumer-problem)** - my last contribution: 2026-11-30
+**[os-lab4_producer-consumer-problem](https://github.com/Abdelaziz-Islam-Galal/os-lab4_producer-consumer-problem)** - my last contribution: 2026-11-30 
   _No description provided._
-**[ROV27](https://github.com/AURobotics/ROV27) · [📖 README](https://github.com/AURobotics/ROV27/blob/main/README.md)** - my last contribution: 2026-11-20
+**[ROV27](https://github.com/AURobotics/ROV27) · [📖 README](https://github.com/AURobotics/ROV27/blob/main/README.md)** - my last contribution: 2026-11-20 
   _No description provided._
-**[ML_lab2-Linear-Models-and-Support-Vector-Machines](https://github.com/Abdelaziz-Islam-Galal/ML_lab2-Linear-Models-and-Support-Vector-Machines)** - my last contribution: 2026-11-19
+**[ML_lab2-Linear-Models-and-Support-Vector-Machines](https://github.com/Abdelaziz-Islam-Galal/ML_lab2-Linear-Models-and-Support-Vector-Machines)** - my last contribution: 2026-11-19 
   _No description provided._
-**[os-lab3-mini-shell](https://github.com/Abdelaziz-Islam-Galal/os-lab3-mini-shell) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab3-mini-shell/blob/main/README.md)** - my last contribution: 2026-10-24
+**[os-lab3-mini-shell](https://github.com/Abdelaziz-Islam-Galal/os-lab3-mini-shell) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab3-mini-shell/blob/main/README.md)** - my last contribution: 2026-10-24 
   complete the shell by adding full functionality for command parsing, redirection, pipes, background processes, error handling, and even the wildcarding. 
-**[UGVC-Rover-26](https://github.com/AURobotics/UGVC-Rover-26) · [📖 README](https://github.com/AURobotics/UGVC-Rover-26/blob/main/README.md)** - my last contribution: 2026-10-14
+**[UGVC-Rover-26](https://github.com/AURobotics/UGVC-Rover-26) · [📖 README](https://github.com/AURobotics/UGVC-Rover-26/blob/main/README.md)** - my last contribution: 2026-10-14 
   Monorepo for our participation in the UGVC 2026 competition organized by ICMTC in Egypt
-**[os-lab2](https://github.com/Abdelaziz-Islam-Galal/os-lab2) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab2/blob/main/README.md)** - my last contribution: 2026-10-09
+**[os-lab2](https://github.com/Abdelaziz-Islam-Galal/os-lab2) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab2/blob/main/README.md)** - my last contribution: 2026-10-09 
   bash script for a simple antivirus quarantine and restoring files
-**[packages](https://github.com/typst/packages) · [📖 README](https://github.com/typst/packages/blob/main/README.md)** - my last contribution: 2026-09-16
+**[packages](https://github.com/typst/packages) · [📖 README](https://github.com/typst/packages/blob/main/README.md)** - my last contribution: 2026-09-16 
   Packages for Typst.
-**[araby-book](https://github.com/Abdelaziz-Islam-Galal/araby-book) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/araby-book/blob/main/README.md)** - my last contribution: 2026-09-11
+**[araby-book](https://github.com/Abdelaziz-Islam-Galal/araby-book) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/araby-book/blob/main/README.md)** - my last contribution: 2026-09-11 
   a package for writing  arabic books
-**[Telegram-Scarping](https://github.com/Abdelaziz-Islam-Galal/Telegram-Scarping)** - my last contribution: 2026-08-30
+**[Telegram-Scarping](https://github.com/Abdelaziz-Islam-Galal/Telegram-Scarping)** - my last contribution: 2026-08-30 
   Authorise, save credentials in data base, fetch credentials, fetch data from telegram, clean data and chunck
-**[Training-2026](https://github.com/AURobotics/Training-2026) · [📖 README](https://github.com/AURobotics/Training-2026/blob/main/README.md)** - my last contribution: 2026-08-20
+**[Training-2026](https://github.com/AURobotics/Training-2026) · [📖 README](https://github.com/AURobotics/Training-2026/blob/main/README.md)** - my last contribution: 2026-08-20 
   Files for training preparation in the 2026 season, primarily templates and auxiliary source files
-**[llm_engineering_ed_course](https://github.com/Abdelaziz-Islam-Galal/llm_engineering_ed_course) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/llm_engineering_ed_course/blob/main/README.md)** - my last contribution: 2026-08-08
+**[llm_engineering_ed_course](https://github.com/Abdelaziz-Islam-Galal/llm_engineering_ed_course) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/llm_engineering_ed_course/blob/main/README.md)** - my last contribution: 2026-08-08 
   Repo to accompany my mastering LLM engineering course
-**[ROV26](https://github.com/AURobotics/ROV26)** - my last contribution: 2026-06-28
+**[ROV26](https://github.com/AURobotics/ROV26)** - my last contribution: 2026-06-28 
   Monorepo for our participation in MATE ROV 2026
-**[graphs_ds2](https://github.com/Abdelaziz-Islam-Galal/graphs_ds2)** - my last contribution: 2026-05-17
+**[graphs_ds2](https://github.com/Abdelaziz-Islam-Galal/graphs_ds2)** - my last contribution: 2026-05-17 
   Topological Sort and Minimum Spanning Tree
-**[RL-intro](https://github.com/Abdelaziz-Islam-Galal/RL-intro)** - my last contribution: 2026-05-11
+**[RL-intro](https://github.com/Abdelaziz-Islam-Galal/RL-intro)** - my last contribution: 2026-05-11 
   introduction in implementing reinforcement learning - Markov Decision Process (MDP)
-**[Sudoko-CSP](https://github.com/Abdelaziz-Islam-Galal/Sudoko-CSP)** - my last contribution: 2026-05-03
+**[Sudoko-CSP](https://github.com/Abdelaziz-Islam-Galal/Sudoko-CSP)** - my last contribution: 2026-05-03 
   Sudoko game with AI agent using the CSP algorithms to solve the game
-**[RedBalck-Trees](https://github.com/Abdelaziz-Islam-Galal/RedBalck-Trees)** - my last contribution: 2026-04-26
+**[RedBalck-Trees](https://github.com/Abdelaziz-Islam-Galal/RedBalck-Trees)** - my last contribution: 2026-04-26 
   implementation and dictionary example usage
-**[connect-4-AI-agent-game](https://github.com/Abdelaziz-Islam-Galal/connect-4-AI-agent-game)** - my last contribution: 2026-04-20
+**[connect-4-AI-agent-game](https://github.com/Abdelaziz-Islam-Galal/connect-4-AI-agent-game)** - my last contribution: 2026-04-20 
   using optional algorithm: minmax / minmax with prunning / minmax with stochasticity
-**[Informed-and-Uninformed-Search-Algorithms-to-Solve-8-Puzzle](https://github.com/Abdelaziz-Islam-Galal/Informed-and-Uninformed-Search-Algorithms-to-Solve-8-Puzzle)** - my last contribution: 2026-03-17
+**[Informed-and-Uninformed-Search-Algorithms-to-Solve-8-Puzzle](https://github.com/Abdelaziz-Islam-Galal/Informed-and-Uninformed-Search-Algorithms-to-Solve-8-Puzzle)** - my last contribution: 2026-03-17 
   This problem appeared as a project in the edX course ColumbiaX: CSMM.101x Artificial Intelligence (AI). In this assignment, an agent will be implemented to solve the 8-puzzle game.
-**[Sorting-Techniques](https://github.com/Abdelaziz-Islam-Galal/Sorting-Techniques) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Sorting-Techniques/blob/main/README.md)** - my last contribution: 2026-03-17
+**[Sorting-Techniques](https://github.com/Abdelaziz-Islam-Galal/Sorting-Techniques) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Sorting-Techniques/blob/main/README.md)** - my last contribution: 2026-03-17 
   comparing bubble sort, selection sort and insertion sort.
-**[AURobotics-ROV26-Photogrammetry](https://github.com/AURobotics/AURobotics-ROV26-Photogrammetry) · [📖 README](https://github.com/AURobotics/AURobotics-ROV26-Photogrammetry/blob/main/README.md)** - my last contribution: 2026-03-04
+**[AURobotics-ROV26-Photogrammetry](https://github.com/AURobotics/AURobotics-ROV26-Photogrammetry) · [📖 README](https://github.com/AURobotics/AURobotics-ROV26-Photogrammetry/blob/main/README.md)** - my last contribution: 2026-03-04 
   _No description provided._
-**[Programming-2_Lab-10](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-10) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-10/blob/main/README.md)** - my last contribution: 2025-12-22
+**[Programming-2_Lab-10](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-10) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-10/blob/main/README.md)** - my last contribution: 2025-12-22 
   _No description provided._
-**[Programming-2_Lab-9](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-9) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-9/blob/main/README.md)** - my last contribution: 2025-12-01
+**[Programming-2_Lab-9](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-9) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-9/blob/main/README.md)** - my last contribution: 2025-12-01 
   _No description provided._
-**[Programming-2_Lab-8](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-8) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-8/blob/main/README.md)** - my last contribution: 2025-11-23
+**[Programming-2_Lab-8](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-8) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-8/blob/main/README.md)** - my last contribution: 2025-11-23 
   _No description provided._
-**[Programming-2_Lab-7](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-7) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-7/blob/main/README.md)** - my last contribution: 2025-11-20
+**[Programming-2_Lab-7](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-7) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-7/blob/main/README.md)** - my last contribution: 2025-11-20 
   _No description provided._
-**[Programming-2_Lab-6](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-6) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-6/blob/main/README.md)** - my last contribution: 2025-11-02
+**[Programming-2_Lab-6](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-6) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-6/blob/main/README.md)** - my last contribution: 2025-11-02 
   _No description provided._
-**[Programming-2_Lab-5](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-5) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-5/blob/main/README.md)** - my last contribution: 2025-10-27
+**[Programming-2_Lab-5](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-5) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-5/blob/main/README.md)** - my last contribution: 2025-10-27 
   _No description provided._
-**[AUR-Training-25-Final-Project](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25-Final-Project) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25-Final-Project/blob/main/README.md)** - my last contribution: 2025-10-25
+**[AUR-Training-25-Final-Project](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25-Final-Project) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25-Final-Project/blob/main/README.md)** - my last contribution: 2025-10-25 
   Design and create a full robot from scratch. The robot’s task is to pick up a box from behind a 3 cm wall, deliver it to its specified destination, drop it, and so on until all boxes are delivered. There are 3 different types of boxes; each with its unique instructions.
-**[Programming-2_Lab-4](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-4) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-4/blob/main/README.md)** - my last contribution: 2025-10-20
+**[Programming-2_Lab-4](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-4) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-4/blob/main/README.md)** - my last contribution: 2025-10-20 
   _No description provided._
-**[AUR-Training-25](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25/blob/main/README.md)** - my last contribution: 2025-10-14
+**[AUR-Training-25](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25/blob/main/README.md)** - my last contribution: 2025-10-14 
   _No description provided._
-**[Lulu-E-Commerce-Project](https://github.com/M7md5ald/Lulu-E-Commerce-Project) · [📖 README](https://github.com/M7md5ald/Lulu-E-Commerce-Project/blob/main/README.md)** - my last contribution: 2025-08-30
+**[Lulu-E-Commerce-Project](https://github.com/M7md5ald/Lulu-E-Commerce-Project) · [📖 README](https://github.com/M7md5ald/Lulu-E-Commerce-Project/blob/main/README.md)** - my last contribution: 2025-08-30 
   _No description provided._
-**[simple_word-checker](https://github.com/Abdelaziz-Islam-Galal/simple_word-checker) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/simple_word-checker/blob/main/README.md)** - my last contribution: 2025-06-29
+**[simple_word-checker](https://github.com/Abdelaziz-Islam-Galal/simple_word-checker) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/simple_word-checker/blob/main/README.md)** - my last contribution: 2025-06-29 
   _No description provided._
-**[infix-postfix-evaluate](https://github.com/Abdelaziz-Islam-Galal/infix-postfix-evaluate) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/infix-postfix-evaluate/blob/main/README.md)** - my last contribution: 2025-06-29
+**[infix-postfix-evaluate](https://github.com/Abdelaziz-Islam-Galal/infix-postfix-evaluate) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/infix-postfix-evaluate/blob/main/README.md)** - my last contribution: 2025-06-29 
   creating then evaluating a postfix expression from an infix expression
-**[Quine-McCluskey-method](https://github.com/Abdelaziz-Islam-Galal/Quine-McCluskey-method)** - my last contribution: 2025-06-29
+**[Quine-McCluskey-method](https://github.com/Abdelaziz-Islam-Galal/Quine-McCluskey-method)** - my last contribution: 2025-06-29 
   Finding all prime implicants, essential prime implicants and a minimum SOP for input minterms and don't-cares
-**[Programming-1-project](https://github.com/Abdelaziz-Islam-Galal/Programming-1-project) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-1-project/blob/main/README.md)** - my last contribution: 2025-02-27
+**[Programming-1-project](https://github.com/Abdelaziz-Islam-Galal/Programming-1-project) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-1-project/blob/main/README.md)** - my last contribution: 2025-02-27 
   Hotel Management System using C
 
 <!-- CONTRIBUTIONS_END -->
 
-_Last updated: 2026-12-28 06:28 UTC_
+_Last updated: 2026-12-28 06:31 UTC_
 
 ---
 
