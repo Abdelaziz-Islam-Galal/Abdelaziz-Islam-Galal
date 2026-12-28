@@ -97,19 +97,56 @@ def build_pr_section(prs):
     return "\n".join(lines)
 
 def get_repos():
-    """Fetch all repos the user has contributed to (owned + collaborator)."""
-    repos = []
+    """Repos the user owns, plus repos where they authored a PR/issue."""
+    # 1. Owned repos only (drop organization_member)
+    owned = []
     page = 1
     while True:
         batch = api_get(
             f"/user/repos?per_page=100&page={page}"
-            "&affiliation=owner,collaborator,organization_member"
+            "&affiliation=owner"          # <-- was owner,collaborator,organization_member
             "&sort=pushed&direction=desc"
         )
         if not batch:
             break
-        repos.extend(batch)
+        owned.extend(batch)
         page += 1
+
+    # 2. Repos where you authored a PR (external contributions)
+    pr_repos = {}
+    page = 1
+    while True:
+        data = api_get(
+            f"/search/issues?q=author:{USERNAME}+type:pr+is:public"
+            f"&sort=updated&order=desc&per_page=100&page={page}"
+        )
+        items = data.get("items", [])
+        if not items:
+            break
+        for item in items:
+            full = repo_name_from_url(item["repository_url"])
+            # track the latest PR date per repo
+            d = (item.get("pull_request") or {}).get("merged_at") or item["updated_at"]
+            if full not in pr_repos or d > pr_repos[full]:
+                pr_repos[full] = d
+        if len(items) < 100:
+            break
+        page += 1
+
+    # 3. Merge: owned repos + PR'd repos, dedupe
+    seen = {r["full_name"] for r in owned}
+    repos = list(owned)
+
+    for full, last_date in pr_repos.items():
+        if full in seen:
+            continue
+        try:
+            repo = api_get(f"/repos/{full}")
+            repo["_my_last_date"] = last_date   # use YOUR contribution date
+            repos.append(repo)
+        except Exception:
+            continue  # repo deleted / private
+
     return repos
 
 def has_readme(full_name):
@@ -121,8 +158,7 @@ def has_readme(full_name):
         return None
 
 def get_last_contribution_date(repo):
-    """Latest of pushed_at / updated_at (proxy for 'last contribution')."""
-    return repo.get("pushed_at") or repo.get("updated_at") or ""
+    return repo.get("_my_last_date") or repo.get("pushed_at") or repo.get("updated_at") or ""
 
 def load_custom_descriptions():
     p = Path("descriptions.json")
@@ -154,7 +190,7 @@ def build_contributions_section(repos, custom):
         if readme_url:
             title += f" · [📖 README]({readme_url})"
 
-        lines.append(f"- **{date}** — {title}  \n  {desc}")
+        lines.append(f"**{title}** - my last contribution: {date}\n  {desc}")
 
     return "\n".join(lines)
 
