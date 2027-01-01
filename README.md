@@ -57,15 +57,15 @@ bash scripts that makes my laptop feel more "homey"
 - **[os-lab6_cpu-scheduling-algorithms](https://github.com/Abdelaziz-Islam-Galal/os-lab6_cpu-scheduling-algorithms) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab6_cpu-scheduling-algorithms/blob/main/README.md)** - my last contribution: 2026-12-15  
 _No description provided._
 - **[DataBase-Labs](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs/blob/main/README.md)** - my last contribution: 2026-12-12  
-_No description provided._
+sql database labs 4 to 9 tasks
 - **[os-lab5-docker-intro](https://github.com/Abdelaziz-Islam-Galal/os-lab5-docker-intro)** - my last contribution: 2026-12-05  
 _No description provided._
 - **[os-lab4_producer-consumer-problem](https://github.com/Abdelaziz-Islam-Galal/os-lab4_producer-consumer-problem)** - my last contribution: 2026-11-30  
 _No description provided._
 - **[ROV27](https://github.com/AURobotics/ROV27) · [📖 README](https://github.com/AURobotics/ROV27/blob/main/README.md)** - my last contribution: 2026-11-20  
-_No description provided._
+Monorepo for our participation in MATE ROV 2027
 - **[ML_lab2-Linear-Models-and-Support-Vector-Machines](https://github.com/Abdelaziz-Islam-Galal/ML_lab2-Linear-Models-and-Support-Vector-Machines)** - my last contribution: 2026-11-19  
-_No description provided._
+Vectorized linear, logistic, softmax, and SVM implementations in NumPy benchmarked against scikit-learn across hyperparameters, kernels, and bonus SMO/imbalance tasks.
 - **[os-lab3-mini-shell](https://github.com/Abdelaziz-Islam-Galal/os-lab3-mini-shell) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/os-lab3-mini-shell/blob/main/README.md)** - my last contribution: 2026-10-24  
 complete the shell by adding full functionality for command parsing, redirection, pipes, background processes, error handling, and even the wildcarding. 
 - **[UGVC-Rover-26](https://github.com/AURobotics/UGVC-Rover-26) · [📖 README](https://github.com/AURobotics/UGVC-Rover-26/blob/main/README.md)** - my last contribution: 2026-10-14  
@@ -109,19 +109,19 @@ _No description provided._
 - **[Programming-2_Lab-7](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-7) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-7/blob/main/README.md)** - my last contribution: 2025-11-20  
 _No description provided._
 - **[Programming-2_Lab-6](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-6) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-6/blob/main/README.md)** - my last contribution: 2025-11-02  
-_No description provided._
+UML analysis and design for the SkillForge e-learning platform covering use case, activity, class, and sequence diagrams
 - **[Programming-2_Lab-5](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-5) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-5/blob/main/README.md)** - my last contribution: 2025-10-27  
-_No description provided._
+Java Swing Student Management System with OOP CRUD workflows, login/dashboard UI, input validation, and file persistence
 - **[AUR-Training-25-Final-Project](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25-Final-Project) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25-Final-Project/blob/main/README.md)** - my last contribution: 2025-10-25  
 Design and create a full robot from scratch. The robot’s task is to pick up a box from behind a 3 cm wall, deliver it to its specified destination, drop it, and so on until all boxes are delivered. There are 3 different types of boxes; each with its unique instructions.
 - **[Programming-2_Lab-4](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-4) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/Programming-2_Lab-4/blob/main/README.md)** - my last contribution: 2025-10-20  
-_No description provided._
+Java OOP retail inventory management system with file-backed Admin and Employee workflows, plus Part 2 refactoring
 - **[AUR-Training-25](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/AUR-Training-25/blob/main/README.md)** - my last contribution: 2025-10-14  
-_No description provided._
+summer of 2025 training tasks as a trainee in AU-Robotics
 - **[Lulu-E-Commerce-Project](https://github.com/M7md5ald/Lulu-E-Commerce-Project) · [📖 README](https://github.com/M7md5ald/Lulu-E-Commerce-Project/blob/main/README.md)** - my last contribution: 2025-08-30  
 _No description provided._
 - **[simple_word-checker](https://github.com/Abdelaziz-Islam-Galal/simple_word-checker) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/simple_word-checker/blob/main/README.md)** - my last contribution: 2025-06-29  
-_No description provided._
+uses a dictionary that is then is deployed into an AVL tree, input sentence is entered and each word is checked
 - **[infix-postfix-evaluate](https://github.com/Abdelaziz-Islam-Galal/infix-postfix-evaluate) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/infix-postfix-evaluate/blob/main/README.md)** - my last contribution: 2025-06-29  
 creating then evaluating a postfix expression from an infix expression
 - **[Quine-McCluskey-method](https://github.com/Abdelaziz-Islam-Galal/Quine-McCluskey-method)** - my last contribution: 2025-06-29  
@@ -131,7 +131,7 @@ Hotel Management System using C
 
 <!-- CONTRIBUTIONS_END -->
 
-_Last updated: 2026-12-31 11:29 UTC_
+_Last updated: 2027-01-01 11:44 UTC_
 
 ---
 
