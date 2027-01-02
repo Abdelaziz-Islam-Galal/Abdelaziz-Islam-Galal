@@ -58,6 +58,8 @@ bash scripts that makes my laptop feel more "homey"
 _No description provided._
 - **[DataBase-Labs](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs) · [📖 README](https://github.com/Abdelaziz-Islam-Galal/DataBase-Labs/blob/main/README.md)** - my last contribution: 2026-12-12  
 sql database labs 4 to 9 tasks
+- **[ML-Assignment-3_Algorithms-and-neural-networks](https://github.com/Abdelaziz-Islam-Galal/ML-Assignment-3_Algorithms-and-neural-networks)** - my last contribution: 2026-12-12  
+_No description provided._
 - **[os-lab5-docker-intro](https://github.com/Abdelaziz-Islam-Galal/os-lab5-docker-intro)** - my last contribution: 2026-12-05  
 _No description provided._
 - **[os-lab4_producer-consumer-problem](https://github.com/Abdelaziz-Islam-Galal/os-lab4_producer-consumer-problem)** - my last contribution: 2026-11-30  
@@ -131,7 +133,7 @@ Hotel Management System using C
 
 <!-- CONTRIBUTIONS_END -->
 
-_Last updated: 2027-01-01 11:44 UTC_
+_Last updated: 2027-01-02 10:44 UTC_
 
 ---
 
